@@ -37,11 +37,27 @@ const routes: RouteRecordRaw[] = [
         },
       },
       {
+        name: 'BudgetAllocation',
+        path: '/acc/budget-allocation',
+        component: () => import('#/views/acc/budget-allocation/index.vue'),
+        meta: {
+          title: $t('page.acc.budgetAllocation'),
+        },
+      },
+      {
         name: 'BrokerManage',
         path: '/acc/broker-manage',
         component: () => import('#/views/acc/broker-manage/index.vue'),
         meta: {
           title: $t('page.acc.brokerManage'),
+        },
+      },
+      {
+        name: 'BankCard',
+        path: '/acc/bank-card',
+        component: () => import('#/views/acc/bank-card/index.vue'),
+        meta: {
+          title: $t('page.acc.bankCard'),
         },
       },
     ],

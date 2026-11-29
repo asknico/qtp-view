@@ -1,4 +1,5 @@
 export const DictEnum = {
+  ACC_BANK_CARD: 'acc_bank_card', // 银行卡（2.7 开户银行下拉）
   SYS_COMMON_STATUS: 'sys_common_status',
   SYS_DEVICE_TYPE: 'sys_device_type', // 设备类型
   SYS_GRANT_TYPE: 'sys_grant_type', // 授权类型

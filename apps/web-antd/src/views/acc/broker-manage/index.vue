@@ -177,6 +177,21 @@ async function handleExport() {
 
 <template>
   <Page :auto-content-height="true">
+    <!-- 页头：主标题 + 副标题（对齐账户与资金模块统一口径；新增 / 导出在表格工具栏） -->
+    <div class="mb-3 flex items-start justify-between gap-4">
+      <div>
+        <h1 class="qtp-page-title">券商管理</h1>
+        <p class="qtp-page-desc">
+          维护券商基础档案与默认费率政策：机构类型、许可证号、默认佣金口径、交收周期与支持市场；券商账户新建时以启用券商作为字典源，费率变更在此统一维护。体系绑定：银行卡（券商级
+          · 多张）与资金池（券商级 ·
+          一对一）均在券商档案下管理，池内类别在预算分配配置。
+        </p>
+      </div>
+      <div class="flex shrink-0 items-center gap-2">
+        <a-button @click="reload">⟳ 刷新</a-button>
+      </div>
+    </div>
+
     <!-- 顶部四张统计卡：券商总数 / 覆盖市场 / 佣金区间 / 佣金口径分布 -->
     <div class="mb-3 grid grid-cols-2 gap-3 xl:grid-cols-4">
       <div
