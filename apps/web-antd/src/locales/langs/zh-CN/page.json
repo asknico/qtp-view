@@ -23,6 +23,8 @@
     "brokerAccounts": "券商账户",
     "cashFlow": "资金流水",
     "brokerManage": "券商管理",
-    "bankTransfer": "银证转账"
+    "bankTransfer": "银证转账",
+    "budgetAllocation": "预算分配",
+    "bankCard": "银行卡管理"
   }
 }

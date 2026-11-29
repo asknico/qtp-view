@@ -476,11 +476,11 @@ function netColorClass(value: null | number | undefined): string {
     <!-- 页头：标题 + 描述 + 主操作（设计稿口径） -->
     <div class="mb-3 flex items-start justify-between gap-4">
       <div>
-        <div class="text-lg font-semibold">银证转账</div>
-        <div class="mt-0.5 text-xs text-muted-foreground">
+        <h1 class="qtp-page-title">银证转账</h1>
+        <p class="qtp-page-desc">
           转账记录、累计净入金（算真实收益率的前提）与定投入金计划；整页数据随所选
           券商账户联动，转账窗口按 2026-07-06 新规 07:35–16:00。
-        </div>
+        </p>
       </div>
       <div class="flex shrink-0 items-center gap-2">
         <!-- 券商账户切换：整页唯一筛选维度 -->

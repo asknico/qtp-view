@@ -3,8 +3,9 @@
  *
  * 两套排版体系（antd 默认 vs 金融看板自定义）的唯一事实来源。
  * 2026-11-18 字体审查后的阶梯（7 级，底线 12px）：
- *   20 页面标题 / 16 区块标题 / 26 KPI 主数字 / 18 中型数值
+ *   18 页面标题 / 16 区块标题 / 26 KPI 主数字 / 18 中型数值
  *   / 14 基准正文 / 13 次要正文 / 12 辅助信息（下限）/ 11 仅徽标
+ * 2026-11-28：页面标题由 20px 下调至 18px（对齐 UI 原型），与中型数值同级。
  *
  * 约定：
  * - 禁止在业务组件里写死 font-size / font-weight 像素值（stylelint 强制）
@@ -33,8 +34,8 @@
   /* 中型数值：KV 值、仪表盘中心值、资金卡数值 */
   --font-value: 18px;
 
-  /* 页面标题、大型指标值 */
-  --font-page: 20px;
+  /* 页面标题、大型指标值（原型 .ph h1 对齐值，2026-11-28 由 20px 下调） */
+  --font-page: 18px;
 
   /* KPI 大数字 */
   --font-kpi: 26px;
@@ -51,4 +52,26 @@
 
   /* 资金账号、金额等需要逐位对齐的字段 */
   --font-numeric: ui-monospace, consolas, 'SF Mono', monospace;
+}
+
+/* ---------------------------------------------------------------------------
+ * 账户与资金模块 · 统一页头（5 个页面共用，防止各页字号漂移）
+ *   券商账户 / 资金流水 / 银证转账 / 预算分配 / 券商管理
+ *   对齐 UI 原型 .ph h1（18px / 600）与 .ph .desc（13px / muted）。
+ *   只定义字号 / 字重 / 颜色，布局（flex、间距、右侧操作）仍由各页自管。
+ * ------------------------------------------------------------------------- */
+.qtp-page-title {
+  margin: 0;
+  font-size: var(--font-page); /* 18px */
+  font-weight: var(--font-weight-strong); /* 600 */
+  line-height: 1.4;
+  letter-spacing: -0.2px;
+}
+
+.qtp-page-desc {
+  max-width: 940px;
+  margin: 3px 0 0;
+  font-size: var(--font-body); /* 13px */
+  line-height: 1.55;
+  color: hsl(var(--muted-foreground));
 }

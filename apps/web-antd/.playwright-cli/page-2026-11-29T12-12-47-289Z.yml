@@ -1,0 +1,440 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Q
+      - generic [ref=e6]:
+        - text: QtP 交易管理
+        - generic [ref=e7]: PERSONAL STOCK OS
+    - generic [ref=e8]:
+      - generic [ref=e9] [cursor=pointer]:
+        - generic [ref=e12]: 驾驶舱
+        - generic [ref=e13]: ›
+      - generic [ref=e14] [cursor=pointer]:
+        - generic [ref=e17]: 账户与资金
+        - generic [ref=e18]: ›
+      - generic [ref=e19]:
+        - link "2.1 券商账户" [ref=e20] [cursor=pointer]:
+          - /url: 07_2.1%E5%88%B8%E5%95%86%E8%B4%A6%E6%88%B7.html
+        - link "2.2 资金流水" [ref=e21] [cursor=pointer]:
+          - /url: 08_2.2%E8%B5%84%E9%87%91%E6%B5%81%E6%B0%B4.html
+        - link "2.3 银证转账" [ref=e22] [cursor=pointer]:
+          - /url: 09_2.3%E9%93%B6%E8%AF%81%E8%BD%AC%E8%B4%A6.html
+        - link "2.4 预算分配" [ref=e23] [cursor=pointer]:
+          - /url: 10_2.4%E9%A2%84%E7%AE%97%E5%88%86%E9%85%8D.html
+        - link "2.5 账户对账" [ref=e24] [cursor=pointer]:
+          - /url: 11_2.5%E8%B4%A6%E6%88%B7%E5%AF%B9%E8%B4%A6.html
+        - link "2.6 券商管理" [ref=e25] [cursor=pointer]:
+          - /url: 12_2.6%E5%88%B8%E5%95%86%E7%AE%A1%E7%90%86.html
+        - link "2.7 银行卡管理" [ref=e26] [cursor=pointer]:
+          - /url: 80_2.7%E9%93%B6%E8%A1%8C%E5%8D%A1%E7%AE%A1%E7%90%86.html
+      - generic [ref=e28] [cursor=pointer]:
+        - generic [ref=e31]: 交易流水
+        - generic [ref=e32]: ›
+      - generic [ref=e33] [cursor=pointer]:
+        - generic [ref=e37]: 持仓管理
+        - generic [ref=e38]: ›
+      - generic [ref=e39] [cursor=pointer]:
+        - generic [ref=e42]: 自选与股票池
+        - generic [ref=e43]: ›
+      - generic [ref=e44] [cursor=pointer]:
+        - generic [ref=e47]: 研究与决策
+        - generic [ref=e48]: ›
+      - generic [ref=e49] [cursor=pointer]:
+        - generic [ref=e52]: 交易计划与执行
+        - generic [ref=e53]: ›
+      - generic [ref=e54] [cursor=pointer]:
+        - generic [ref=e57]: 风险与纪律
+        - generic [ref=e58]: ›
+      - generic [ref=e59] [cursor=pointer]:
+        - generic [ref=e62]: 复盘与绩效
+        - generic [ref=e63]: ›
+      - generic [ref=e64] [cursor=pointer]:
+        - generic [ref=e67]: 税费与成本
+        - generic [ref=e68]: ›
+      - generic [ref=e69] [cursor=pointer]:
+        - generic [ref=e72]: 数据与工具
+        - generic [ref=e73]: ›
+      - generic [ref=e74] [cursor=pointer]:
+        - generic [ref=e77]: 系统管理
+        - generic [ref=e78]: ›
+    - generic [ref=e79]:
+      - generic [ref=e80]: 倪
+      - generic [ref=e81]:
+        - generic [ref=e82]: 倪 · 个人账户
+        - text: 4 个券商 · 单用户模式
+  - generic [ref=e83]:
+    - banner [ref=e84]:
+      - generic [ref=e85]:
+        - text: 账户与资金
+        - generic [ref=e86]: /
+        - generic [ref=e87]: 银行卡管理
+      - generic [ref=e88]:
+        - text: 🔍 搜索股票代码 / 名称 / 功能
+        - generic [ref=e89]: ⌘K
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - text: 上证指数
+          - generic [ref=e92]: 3,412.55
+          - generic [ref=e93]: +0.62%
+        - generic [ref=e94]:
+          - text: 沪深300
+          - generic [ref=e95]: 3,986.20
+          - generic [ref=e96]: +0.48%
+        - generic [ref=e97]:
+          - text: 创业板指
+          - generic [ref=e98]: 2,158.34
+          - generic [ref=e99]: "-0.31%"
+      - generic [ref=e100]:
+        - generic [ref=e101]: 16:10 已同步
+        - generic [ref=e103]:
+          - text: 🔔
+          - generic [ref=e104]: "5"
+        - generic [ref=e105]: ⚙
+        - generic [ref=e106]: 倪
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "银行卡管理" [level=1] [ref=e110]
+          - generic [ref=e111]: 银行卡为个人资产档案（一人多卡 · 卡券商分离）：一张卡可绑定多个券商并指定用途（出入金 / 仅入金 / 仅出金）；每家券商有且仅有一张默认卡（入金优先通道），出入金与出金计划均使用该券商的绑定卡。悬停绑定行可查看绑定日期。资金池为券商级一对一，在「预算分配」中配置。
+        - generic [ref=e112]: ＋ 新增银行卡
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: 银行卡总数
+            - generic [ref=e121]: 5 张
+            - generic [ref=e122]: 覆盖 5 家券商 · 1 家未绑卡
+          - generic [ref=e124]:
+            - generic [ref=e125]: 绑定关系
+            - generic [ref=e130]: 8 条
+            - generic [ref=e131]: 默认卡 5 · 每家券商有且仅有一张
+          - generic [ref=e133]:
+            - generic [ref=e134]: 卡状态
+            - generic [ref=e139]: 5 正常
+            - generic [ref=e140]: 待验证 0 · 停用 0
+          - generic [ref=e142]:
+            - generic [ref=e143]: 开户银行分布
+            - generic [ref=e148]: 4 家
+            - generic [ref=e149]: 招商 1 · 工商 1 · 建设 2 · 邮储 1
+        - generic [ref=e151]:
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - generic [ref=e155]: 绑定券商
+              - combobox "绑定券商" [ref=e156] [cursor=pointer]:
+                - option "全部" [selected]
+                - option "华泰证券"
+                - option "国泰君安"
+                - option "招商证券"
+                - option "东方财富"
+                - option "华宝证券"
+                - option "银河证券"
+            - generic [ref=e157]:
+              - generic [ref=e158]: 开户银行
+              - combobox "开户银行" [ref=e159] [cursor=pointer]:
+                - option "全部" [selected]
+                - option "招商银行"
+                - option "工商银行"
+                - option "建设银行"
+                - option "邮储银行"
+            - generic [ref=e160]:
+              - button "搜索" [ref=e161] [cursor=pointer]
+              - button "↺ 重置" [ref=e162]
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - heading "银行卡列表" [level=3] [ref=e165]
+              - generic [ref=e166]: 5 张卡 · 8 条绑定 · 5 家券商
+              - generic [ref=e167]:
+                - button "删除" [disabled] [ref=e168]
+                - button "⟳" [ref=e169] [cursor=pointer]
+                - button "☰" [ref=e170] [cursor=pointer]
+            - generic:
+              - table [ref=e172]:
+                - rowgroup [ref=e185]:
+                  - row [ref=e186]:
+                    - columnheader [ref=e187]:
+                      - checkbox "全选" [ref=e188] [cursor=pointer]
+                    - columnheader "卡号" [ref=e189]
+                    - columnheader "卡别名" [ref=e190]
+                    - columnheader "开户银行" [ref=e191]
+                    - columnheader "户主" [ref=e192]
+                    - columnheader "卡类型" [ref=e193]
+                    - columnheader "状态" [ref=e194]
+                    - columnheader "添加时间" [ref=e195]
+                    - columnheader "备注" [ref=e196]
+                    - columnheader "绑定券商 / 用途 / 是否默认" [ref=e197]
+                    - columnheader "操作" [ref=e198]
+                - rowgroup [ref=e199]:
+                  - row [ref=e200]:
+                    - cell [ref=e201]:
+                      - checkbox "选择 招行卡A" [ref=e202] [cursor=pointer]
+                    - cell "6222 **** 8812" [ref=e203]
+                    - cell "招行卡A" [ref=e204]
+                    - cell "招 招商银行" [ref=e205]:
+                      - generic [ref=e206]:
+                        - generic [ref=e207]: 招
+                        - text: 招商银行
+                    - cell "倪**" [ref=e208]
+                    - cell "借记卡" [ref=e209]
+                    - cell "正常" [ref=e211]
+                    - cell "2026-03-12" [ref=e213]
+                    - cell "招行工资卡" [ref=e214]
+                    - cell "悬停查看绑定日期 解绑" [ref=e215]:
+                      - generic [ref=e216]:
+                        - generic "悬停查看绑定日期" [ref=e217]:
+                          - generic [ref=e218]: 华泰证券
+                          - generic [ref=e219]: ·
+                          - generic [ref=e220]: 出入金
+                          - generic [ref=e221]: （是默认）
+                        - generic [ref=e222] [cursor=pointer]: 解绑
+                    - cell "编辑 · 停用" [ref=e223]
+                  - row [ref=e224]:
+                    - cell "悬停查看绑定日期 解绑 设置默认 ＋ 绑定券商" [ref=e225]:
+                      - generic [ref=e226]:
+                        - generic "悬停查看绑定日期" [ref=e227]:
+                          - generic [ref=e228]: 招商证券
+                          - generic [ref=e229]: ·
+                          - generic [ref=e230]: 出入金
+                          - generic [ref=e231]: （非默认）
+                        - generic [ref=e232] [cursor=pointer]: 解绑
+                        - generic [ref=e233] [cursor=pointer]: 设置默认
+                      - generic [ref=e234]: ＋ 绑定券商
+                  - row [ref=e236]:
+                    - cell [ref=e237]:
+                      - checkbox "选择 工行卡A" [ref=e238] [cursor=pointer]
+                    - cell "6222 **** 3306" [ref=e239]
+                    - cell "工行卡A" [ref=e240]
+                    - cell "工 工商银行" [ref=e241]:
+                      - generic [ref=e242]:
+                        - generic [ref=e243]: 工
+                        - text: 工商银行
+                    - cell "倪**" [ref=e244]
+                    - cell "借记卡" [ref=e245]
+                    - cell "正常" [ref=e247]
+                    - cell "2026-03-15" [ref=e249]
+                    - cell "拆迁赔偿卡" [ref=e250]
+                    - cell "悬停查看绑定日期 解绑" [ref=e251]:
+                      - generic [ref=e252]:
+                        - generic "悬停查看绑定日期" [ref=e253]:
+                          - generic [ref=e254]: 招商证券
+                          - generic [ref=e255]: ·
+                          - generic [ref=e256]: 出入金
+                          - generic [ref=e257]: （是默认）
+                        - generic [ref=e258] [cursor=pointer]: 解绑
+                    - cell "编辑 · 停用" [ref=e259]
+                  - row [ref=e260]:
+                    - cell "悬停查看绑定日期 解绑 设置默认 ＋ 绑定券商" [ref=e261]:
+                      - generic [ref=e262]:
+                        - generic "悬停查看绑定日期" [ref=e263]:
+                          - generic [ref=e264]: 国泰君安
+                          - generic [ref=e265]: ·
+                          - generic [ref=e266]: 仅入金
+                          - generic [ref=e267]: （非默认）
+                        - generic [ref=e268] [cursor=pointer]: 解绑
+                        - generic [ref=e269] [cursor=pointer]: 设置默认
+                      - generic [ref=e270]: ＋ 绑定券商
+                  - row [ref=e272]:
+                    - cell [ref=e273]:
+                      - checkbox "选择 建行卡A" [ref=e274] [cursor=pointer]
+                    - cell "6217 **** 5540" [ref=e275]
+                    - cell "建行卡A" [ref=e276]
+                    - cell "建 建设银行" [ref=e277]:
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: 建
+                        - text: 建设银行
+                    - cell "倪**" [ref=e280]
+                    - cell "借记卡" [ref=e281]
+                    - cell "正常" [ref=e283]
+                    - cell "2026-03-18" [ref=e285]
+                    - cell "收租卡" [ref=e286]
+                    - cell "悬停查看绑定日期 解绑" [ref=e287]:
+                      - generic [ref=e288]:
+                        - generic "悬停查看绑定日期" [ref=e289]:
+                          - generic [ref=e290]: 国泰君安
+                          - generic [ref=e291]: ·
+                          - generic [ref=e292]: 仅入金
+                          - generic [ref=e293]: （是默认）
+                        - generic [ref=e294] [cursor=pointer]: 解绑
+                    - cell "编辑 · 停用" [ref=e295]
+                  - row [ref=e296]:
+                    - cell "悬停查看绑定日期 解绑 设置默认 ＋ 绑定券商" [ref=e297]:
+                      - generic [ref=e298]:
+                        - generic "悬停查看绑定日期" [ref=e299]:
+                          - generic [ref=e300]: 华泰证券
+                          - generic [ref=e301]: ·
+                          - generic [ref=e302]: 出入金
+                          - generic [ref=e303]: （非默认）
+                        - generic [ref=e304] [cursor=pointer]: 解绑
+                        - generic [ref=e305] [cursor=pointer]: 设置默认
+                      - generic [ref=e306]: ＋ 绑定券商
+                  - row [ref=e308]:
+                    - cell [ref=e309]:
+                      - checkbox "选择 邮储卡A" [ref=e310] [cursor=pointer]
+                    - cell "6217 **** 8831" [ref=e311]
+                    - cell "邮储卡A" [ref=e312]
+                    - cell "邮 邮储银行" [ref=e313]:
+                      - generic [ref=e314]:
+                        - generic [ref=e315]: 邮
+                        - text: 邮储银行
+                    - cell "倪**" [ref=e316]
+                    - cell "借记卡" [ref=e317]
+                    - cell "正常" [ref=e319]
+                    - cell "2026-03-18" [ref=e321]
+                    - cell "—" [ref=e322]
+                    - cell "悬停查看绑定日期 解绑 ＋ 绑定券商" [ref=e323]:
+                      - generic [ref=e324]:
+                        - generic "悬停查看绑定日期" [ref=e325]:
+                          - generic [ref=e326]: 东方财富
+                          - generic [ref=e327]: ·
+                          - generic [ref=e328]: 出入金
+                          - generic [ref=e329]: （是默认）
+                        - generic [ref=e330] [cursor=pointer]: 解绑
+                      - generic [ref=e331]: ＋ 绑定券商
+                    - cell "编辑 · 停用" [ref=e333]
+                  - row [ref=e334]:
+                    - cell [ref=e335]:
+                      - checkbox "选择 建行卡B" [ref=e336] [cursor=pointer]
+                    - cell "6217 **** 9902" [ref=e337]
+                    - cell "建行卡B" [ref=e338]
+                    - cell "建 建设银行" [ref=e339]:
+                      - generic [ref=e340]:
+                        - generic [ref=e341]: 建
+                        - text: 建设银行
+                    - cell "倪**" [ref=e342]
+                    - cell "借记卡" [ref=e343]
+                    - cell "正常" [ref=e345]
+                    - cell "2026-05-18" [ref=e347]
+                    - cell "—" [ref=e348]
+                    - cell "悬停查看绑定日期 解绑 ＋ 绑定券商" [ref=e349]:
+                      - generic [ref=e350]:
+                        - generic "悬停查看绑定日期" [ref=e351]:
+                          - generic [ref=e352]: 华宝证券
+                          - generic [ref=e353]: ·
+                          - generic [ref=e354]: 出入金
+                          - generic [ref=e355]: （是默认）
+                        - generic [ref=e356] [cursor=pointer]: 解绑
+                      - generic [ref=e357]: ＋ 绑定券商
+                    - cell "编辑 · 停用" [ref=e359]
+              - generic [ref=e360]:
+                - generic [ref=e361]: 共 5 条
+                - generic [ref=e362]:
+                  - combobox "每页条数" [ref=e363] [cursor=pointer]:
+                    - option "10 条/页" [selected]
+                    - option "20 条/页"
+                    - option "50 条/页"
+                  - generic [ref=e364]:
+                    - button "上一页" [ref=e365]: ‹
+                    - button "1" [ref=e366] [cursor=pointer]
+                    - button "下一页" [ref=e367]: ›
+            - generic [ref=e368]:
+              - generic [ref=e369]: 口径提示
+              - generic [ref=e370]: ·
+              - text: 银行卡为个人资产档案，一张卡可绑定多个券商 · 出入金（银证转账）与出金计划按「绑定券商」取卡 · 默认卡为券商级入金优先通道（每券商唯一）· 资金池为券商级一对一，池内类别在预算分配中配置
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - heading "删除银行卡 DANGER" [level=3]:
+            - text: 删除银行卡
+            - generic: DANGER
+          - generic: 删除后不可恢复，请谨慎操作
+      - generic:
+        - button "取消"
+        - button "删除"
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - heading "新增银行卡 FORM · 2.7-A" [level=3]:
+            - text: 新增银行卡
+            - generic: FORM · 2.7-A
+          - generic: 银行卡为个人资产档案，保存后再绑定到券商；即可在「银证转账」中作为出入金通道
+        - generic: ✕
+      - generic:
+        - generic:
+          - text: 基础信息
+          - generic: 卡号保存后脱敏展示，仅显示尾 4 位
+        - generic:
+          - generic:
+            - generic:
+              - text: 卡别名
+              - emphasis: "*"
+            - textbox "如 招行卡A"
+            - generic: 全局唯一，不可与已有卡别名重复；同银行多张卡建议用 A/B/C 区分
+          - generic:
+            - generic:
+              - text: 开户银行
+              - emphasis: "*"
+            - combobox:
+              - option "请选择银行" [selected]
+              - option "招商银行"
+              - option "工商银行"
+              - option "建设银行"
+              - option "邮储银行"
+              - option "交通银行"
+              - option "其他"
+          - generic:
+            - generic:
+              - text: 卡号
+              - emphasis: "*"
+            - textbox "13–19 位借记卡号"
+            - generic: 仅支持本人借记卡；保存后脱敏展示
+          - generic:
+            - generic:
+              - text: 户主
+              - emphasis: "*"
+            - textbox "开户人姓名"
+            - generic: 须与券商账户实名一致；列表中脱敏展示
+          - generic:
+            - generic: 卡类型
+            - generic:
+              - generic: 借记卡
+              - generic: 存折
+          - generic:
+            - generic: 状态
+            - generic:
+              - generic: 正常
+              - generic: 待验证
+              - generic: 停用
+            - generic: 停用后该卡全部绑定退出出入金通道
+          - generic:
+            - generic: 备注
+            - textbox "选填，如 招行工资卡 / 收租卡"
+        - generic:
+          - generic: 💡
+          - generic: 一张银行卡可绑定多个券商：列表行内「＋ 绑定券商」新增绑定，行内可「解绑 / 设置默认」。默认卡每家券商有且仅有一张，为入金优先通道；出入金（银证转账）按券商取绑定卡。资金池为券商级一对一，在「预算分配」中配置。
+      - generic:
+        - generic: 取消
+        - generic: 保存银行卡
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - heading "绑定券商 FORM · 2.7-B" [level=3]:
+            - text: 绑定券商
+            - generic: FORM · 2.7-B
+        - generic: ✕
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - text: 券商
+              - emphasis: "*"
+            - combobox
+            - generic: 可输入名称模糊搜索；仅列出未与该卡绑定的券商，变更归属可先解绑再重绑
+          - generic:
+            - generic: 卡用途
+            - generic:
+              - generic: 出入金
+              - generic: 仅入金
+              - generic: 仅出金
+          - generic:
+            - generic: 设为默认卡
+            - generic:
+              - generic: 是
+              - generic: 否
+            - generic: 设为默认自动替换该券商原默认卡
+        - generic:
+          - generic: 💡
+          - generic: 绑定后该券商即可在「银证转账」中选择此卡作为出入金通道；绑定日期悬停列表绑定行可查看。
+      - generic:
+        - generic: 取消
+        - generic: 确认绑定

@@ -23,6 +23,8 @@
     "brokerAccounts": "Broker Accounts",
     "cashFlow": "Cash Flow",
     "brokerManage": "Broker Management",
-    "bankTransfer": "Bank-Broker Transfer"
+    "bankTransfer": "Bank-Broker Transfer",
+    "budgetAllocation": "Budget Allocation",
+    "bankCard": "Bank Card Management"
   }
 }

@@ -391,6 +391,19 @@ function money(value: null | number | undefined): string {
 
 <template>
   <Page :auto-content-height="true">
+    <!-- 页头：标题 + 副标题（对齐设计稿口径；导入 / 新增 / 导出在表格工具栏，不重复） -->
+    <div class="mb-3 flex items-start justify-between gap-4">
+      <div>
+        <h1 class="qtp-page-title">资金流水</h1>
+        <p class="qtp-page-desc">
+          银证转账、买卖收付、各项费用、红利利息、冻结解冻等全类型资金流水，支持月度汇总与类型占比。
+        </p>
+      </div>
+      <div class="flex shrink-0 items-center gap-2">
+        <a-button @click="reload">⟳ 刷新</a-button>
+      </div>
+    </div>
+
     <!-- 顶部四张统计卡：本月流入 / 本月流出 / 本月净入金 / 期末资金余额 -->
     <div class="mb-3 grid grid-cols-2 gap-3 xl:grid-cols-4">
       <div

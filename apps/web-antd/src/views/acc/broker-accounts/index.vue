@@ -179,8 +179,8 @@ function onSync() {
   <div class="ba-page">
     <header class="ba-page__head">
       <div class="ba-page__title-wrap">
-        <h1 class="ba-page__title">券商账户</h1>
-        <p class="ba-page__desc">{{ pageDesc }}</p>
+        <h1 class="qtp-page-title">券商账户</h1>
+        <p class="qtp-page-desc">{{ pageDesc }}</p>
       </div>
       <div class="ba-page__actions">
         <span v-if="overview" class="ba-page__sync">
@@ -286,20 +286,6 @@ function onSync() {
   gap: 12px;
   align-items: flex-start;
   margin-bottom: 12px;
-}
-
-.ba-page__title {
-  margin: 0;
-  font-size: var(--font-page);
-  font-weight: var(--font-weight-strong);
-  letter-spacing: -0.3px;
-}
-
-.ba-page__desc {
-  max-width: 820px;
-  margin: 4px 0 0;
-  font-size: var(--font-body);
-  color: hsl(var(--muted-foreground));
 }
 
 .ba-page__actions {
