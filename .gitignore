@@ -63,3 +63,7 @@ apps/web-antd/types/components.d.ts
 skills-lock.json
 .atomcode
 datalog
+
+# test artifacts
+.playwright-cli/
+design-final.png
