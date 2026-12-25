@@ -101,6 +101,8 @@
   },
 
   "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
     "**/.eslintcache": true,
     "**/bower_components": true,
     "**/.turbo": true,
